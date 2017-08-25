@@ -1,0 +1,1 @@
+The frontend is written on Angular 1 (0.7.0 / 2017-06-13), further versions should be overridden with Angular 4 (angular cli)
