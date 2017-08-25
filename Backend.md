@@ -1,0 +1,1 @@
+The backend is written with nodejs and uses MySQL as DB server.
